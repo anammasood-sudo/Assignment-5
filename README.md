@@ -14,7 +14,7 @@ Every week a raw sales export (`data/week-NN-raw.csv`) lands. The team turns it 
 
 ## Files in this project
 - `CLAUDE.md` — the project's rules & context for the AI (it's grown messy).
-- `memory.md` — everything the team has learned and decided, all in one long file.
+- `memory-index.md` — one-page pointer into `memory/` (decisions, lessons, data) — load this by default, open a topic file only when needed.
 - `tasks.md` — the running to-do list.
 - `data/week-42-raw.csv` — a sample raw export to work on.
 
